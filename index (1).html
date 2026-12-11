@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Triveni Business & Engineering Service Consultant, Jalgaon — business registrations, licenses, subsidies, project reports, loans and MIDC services.">
+  <title>Triveni Business & Engineering Service Consultant | Jalgaon</title>
+  <style>
+    :root{--navy:#10243b;--blue:#174d78;--gold:#d6a64f;--cream:#f7f6f2;--ink:#1c2935;--muted:#667482;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{text-decoration:none;color:inherit}
+    .topbar{background:var(--navy);color:#eaf0f5;padding:9px 6%;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 16px #10243b12}
+    .nav{max-width:1160px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);font-size:17px;line-height:1.2}
+    .logo{width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:900;font-size:19px;border:2px solid var(--gold)}
+    nav{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:700;color:#405264}
+    nav a:hover{color:var(--gold)}
+    .btn{display:inline-block;background:var(--gold);color:#172b3d;padding:12px 20px;border-radius:6px;font-weight:800;font-size:14px;transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(.96)}
+    .btn-outline{background:transparent;border:1px solid #ffffffa8;color:white}
+    .hero{background:linear-gradient(110deg,#0d2036f2,#174d78e8),linear-gradient(45deg,#183e5c,#0d2036);color:white;padding:92px 24px 88px}
+    .hero-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center}
+    .eyebrow{color:var(--gold);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:15px}
+    h1{font-size:clamp(36px,5vw,58px);line-height:1.12;max-width:720px;margin-bottom:20px}
+    .hero p{color:#e0e9f0;max-width:650px;font-size:17px;margin-bottom:28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff32;padding:27px;border-radius:14px;backdrop-filter:blur(4px)}
+    .hero-card strong{display:block;color:var(--gold);font-size:32px;margin-bottom:4px}
+    .hero-card span{color:#e5edf4;font-size:14px}
+    .hero-card hr{border:0;border-top:1px solid #ffffff35;margin:18px 0}
+    section{padding:76px 24px}
+    .wrap{max-width:1160px;margin:auto}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 42px}
+    .section-head .eyebrow{color:var(--blue)}
+    h2{font-size:clamp(28px,3vw,38px);color:var(--navy);line-height:1.2;margin-bottom:12px}
+    .section-head p{color:var(--muted)}
+    .services{background:var(--cream)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{background:white;border:1px solid #e8e9e7;border-radius:11px;padding:23px;min-height:170px;transition:.2s}
+    .service:hover{transform:translateY(-4px);box-shadow:0 12px 28px #10243b12}
+    .service .num{color:var(--gold);font-size:13px;font-weight:900;letter-spacing:1px}
+    .service h3{color:var(--navy);font-size:18px;margin:8px 0}
+    .service p{font-size:14px;color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .about-panel{background:var(--navy);color:white;padding:34px;border-radius:14px}
+    .about-panel h3{font-size:23px;color:var(--gold);margin-bottom:12px}
+    .about-panel p{color:#e0e9f0}
+    .checklist{list-style:none;margin-top:18px}
+    .checklist li{margin:9px 0;color:#e8eef4}
+    .checklist li:before{content:"✓";color:var(--gold);font-weight:900;margin-right:10px}
+    .about-copy p{color:var(--muted);margin:14px 0}
+    .contact{background:var(--cream)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .contact-card{background:white;border:1px solid #e6e8e8;border-radius:12px;padding:28px}
+    .contact-card h3{color:var(--navy);margin-bottom:15px;font-size:21px}
+    .detail{margin:13px 0;color:#536271;font-size:15px}
+    .detail b{display:block;color:var(--navy);font-size:13px;text-transform:uppercase;letter-spacing:.7px}
+    .contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+    .map{width:100%;height:300px;border:0;border-radius:10px;margin-top:16px}
+    footer{background:#0b1b2c;color:#d7e0e8;padding:28px 24px;text-align:center;font-size:13px}
+    footer b{color:var(--gold)}
+    @media(max-width:800px){.hero-inner,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:65px 22px}.hero-card{max-width:420px}.grid{grid-template-columns:repeat(2,1fr)}nav{gap:12px;font-size:12px}.nav{padding:12px 16px}.brand{font-size:14px}}
+    @media(max-width:560px){.topbar{justify-content:center;text-align:center}.nav{flex-wrap:wrap}.brand{max-width:250px}nav{order:3;width:100%;justify-content:space-between}.nav>.btn{padding:9px 12px}.grid{grid-template-columns:1fr}section{padding:58px 19px}.hero p{font-size:15px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>📍 MDS Colony, Mehrun, Jalgaon, Maharashtra</span>
+    <span>☎ +91 77689 42982 &nbsp; | &nbsp; Open 24 Hours</span>
+  </div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home"><span class="logo">T</span><span>TRIVENI BUSINESS & ENGINEERING<br>SERVICE CONSULTANT</span></a>
+      <nav>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="btn" href="https://wa.me/917768942982" target="_blank" rel="noopener">Enquire Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">Your business support partner</div>
+          <h1>Turning Business Ideas Into Opportunities.</h1>
+          <p>Professional business and engineering consultancy services in Jalgaon. Get support for registrations, licenses, subsidies, project reports, loans and MIDC-related services.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://wa.me/917768942982?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20consultancy%20services." target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a class="btn btn-outline" href="#services">Explore Services</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <strong>4.5 ★</strong><span>Google rating · 2 reviews</span>
+          <hr>
+          <strong>24/7</strong><span>Listed as open 24 hours</span>
+          <hr>
+          <strong>Jalgaon</strong><span>Serving businesses from MDS Colony, Mehrun</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <div class="eyebrow">About Triveni</div>
+          <h2>Guidance for every step of your business journey.</h2>
+          <p>Triveni Business & Engineering Service Consultant provides a range of consultancy and documentation services for entrepreneurs, businesses and project owners.</p>
+          <p>From business registrations and statutory licenses to subsidy guidance and project reports, connect with the team to discuss the requirements of your project.</p>
+          <a class="btn" href="https://wa.me/917768942982" target="_blank" rel="noopener">Contact the Consultant</a>
+        </div>
+        <div class="about-panel">
+          <h3>Business support, made simpler.</h3>
+          <p>Discuss your requirement and get information about the relevant service, documents and next steps.</p>
+          <ul class="checklist">
+            <li>Business registration and licensing</li>
+            <li>Subsidy and project report assistance</li>
+            <li>Loan and tender-related consultancy</li>
+            <li>MIDC services and plot allotment support</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What we do</div>
+          <h2>Our Services</h2>
+          <p>A range of business, engineering and documentation consultancy services under one roof.</p>
+        </div>
+        <div class="grid">
+          <article class="service"><span class="num">01</span><h3>MIDC Services</h3><p>MIDC plot allotment and related MIDC services.</p></article>
+          <article class="service"><span class="num">02</span><h3>Subsidy Assistance</h3><p>DIC subsidy guidance including PMEGP and CMEGP, plus agriculture subsidy and PMFME.</p></article>
+          <article class="service"><span class="num">03</span><h3>Business Registration</h3><p>Company incorporation support for Private Limited, LLP and FPC.</p></article>
+          <article class="service"><span class="num">04</span><h3>Licenses & Registrations</h3><p>FSSAI, MPCB, GST registration and filing, and other registration and license support.</p></article>
+          <article class="service"><span class="num">05</span><h3>ISO Certification</h3><p>Assistance related to ISO 9001:2015 certification.</p></article>
+          <article class="service"><span class="num">06</span><h3>Project Reports & Loans</h3><p>Project reports for bank loans, project loan and business loan assistance.</p></article>
+          <article class="service"><span class="num">07</span><h3>Tender Work</h3><p>Consultancy support for tender-related work.</p></article>
+          <article class="service"><span class="num">08</span><h3>Digital Signature</h3><p>DSC Class 3 (Digital Signature Certificate) assistance.</p></article>
+          <article class="service"><span class="num">09</span><h3>Special Projects</h3><p>Warehouse project and home loan consultancy support.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Get in touch</div>
+          <h2>Let's Discuss Your Requirement</h2>
+          <p>Contact Triveni Business & Engineering Service Consultant for service details and enquiries.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Contact Information</h3>
+            <div class="detail"><b>Phone / WhatsApp</b>+91 77689 42982</div>
+            <div class="detail"><b>Address</b>Plot No. 12/249, Bhimalaya House, MDS Colony, near Roop Sadan Bungalow, Mehrun, Jalgaon, Maharashtra 425003</div>
+            <div class="detail"><b>Business Hours</b>Listed as open 24 hours</div>
+            <div class="contact-actions">
+              <a class="btn" href="tel:+917768942982">Call Now</a>
+              <a class="btn" href="https://wa.me/917768942982" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Triveni+Business+%26+Engineering+Service+Consultant+MDS+Colony+Jalgaon" target="_blank" rel="noopener">Get Directions</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <h3>Find Us in Jalgaon</h3>
+            <p class="detail">MDS Colony, Mehrun, Jalgaon, Maharashtra 425003.</p>
+            <iframe class="map" title="Map showing Triveni Business and Engineering Service Consultant in Jalgaon" loading="lazy" src="https://maps.google.com/maps?q=Triveni%20Business%20%26%20Engineering%20Service%20Consultant%2C%20Jalgaon&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 <b>Triveni Business & Engineering Service Consultant</b>. All rights reserved.</footer>
+</body>
+</html>
